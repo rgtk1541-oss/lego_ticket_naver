@@ -10,19 +10,19 @@ const brandLetters = [
 
 const cards = [
   {
-  title: "빠른 비상금 서비스!",
+  title: "신용카드 할부",
     image: "/strength_1.png",
-    lines: ["상담에서 입금까지", "5분이면 충분합니다."],
+    lines: ["카드사별 대금 소요시간", "평균 5분 이내"],
   },
   {
-    title: "상품권 매입",
+    title: "소액결제",
     image: "/strength_2.png",
-    lines: ["모바일상품권, 문화상품권, 기프티콘을 가장 빠르게 매입합니다."],
+    lines: ["소액결제 한도로",'비상금을 만들어보세요.'],
   },
   {
-    title: "높은 매입률 ",
+    title: "정보이용료 ",
     image: "/strength_3.png",
-    lines: [" 고객님의 상품권 가치를 극대화합니다."],
+    lines: ["정보이용료 한도로",'비상금을 만들어보세요.'],
   },
 ] as const;
 
