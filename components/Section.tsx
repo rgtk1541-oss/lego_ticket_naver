@@ -86,7 +86,7 @@ const Section = () => {
           href={site.telHref}
           className="mx-auto mb-8 flex w-fit items-center justify-center rounded-full border border-[#1565FF]/15 bg-[#F4F8FF] px-8 py-4 text-[clamp(1.35rem,2.8vw,2rem)] font-bold tracking-[-0.03em] text-[#1565FF] transition-colors hover:bg-[#1565FF] hover:text-white sm:px-10 sm:py-5 [font-family:var(--font-gmarket-sans),sans-serif]"
         >
-          쿠팡상품결제업체 모집중 · 문의가능
+          쿠팡상품결제 <span className="text-red-500">업체 모집중</span> · 문의가능
         </a>
         <h2 className="text-center [font-family:var(--font-gmarket-sans),sans-serif]">
           <span className="block text-[clamp(1.7rem,3.6vw,2.6rem)] font-bold tracking-[-0.04em] text-[#121212]">
