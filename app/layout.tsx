@@ -35,8 +35,8 @@ const notoSansKR = Noto_Sans_KR({
 
 const siteName = "레고티켓";
 const title =
-  process.env.NEXT_PUBLIC_TITLE ?? "소액결제 현금화 | 정보이용료·신용카드 현금화 레고티켓";
-const description = process.env.NEXT_PUBLIC_DESCRIPTION ?? "";
+  process.env.NEXT_PUBLIC_TITLE ?? siteName;
+const description = process.env.NEXT_PUBLIC_DESCRIPTION ?? siteName;
 
 export const metadata: Metadata = {
   title,
@@ -77,7 +77,7 @@ const jsonLd = {
   description,
   telephone: process.env.NEXT_PUBLIC_TEL,
   areaServed: "KR",
-  knowsAbout: ["소액결제 현금화", "정보이용료 현금화", "콘텐츠이용료 현금화", "신용카드 현금화"],
+  knowsAbout: [siteName],
 };
 
 export default function RootLayout({
