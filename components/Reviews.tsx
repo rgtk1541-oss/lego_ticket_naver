@@ -76,7 +76,7 @@ const Reviews = () => {
           }
         }
       `}</style>
-      <img src="/bg2.png" alt="" className="reviews-shot" />
+      <img src="/bg2.png" alt="레고티켓" className="reviews-shot" />
       <div className="reviews-copy">
         <div className="w-full">
           <div className="text-center [font-family:var(--font-noto-sans-kr),sans-serif] min-[1400px]:text-left min-[1400px]:[text-shadow:0_2px_12px_rgba(0,40,120,0.55)]">
@@ -117,7 +117,7 @@ const Reviews = () => {
                 <div className="flex min-w-0 items-center gap-2.5 sm:gap-3.5">
                   <img
                     src={review.avatar}
-                    alt=""
+                    alt="레고티켓"
                     className="size-9 shrink-0 rounded-full object-cover sm:size-11 min-[1400px]:size-12"
                   />
                   <p className="truncate text-base font-bold sm:text-[clamp(1.15rem,1.5vw,1.45rem)] [font-family:var(--font-gmarket-sans),sans-serif]">

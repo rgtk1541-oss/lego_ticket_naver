@@ -5,11 +5,14 @@ type RollingProps = {
 
 const RollingItem = ({ text }: RollingProps) => {
   return (
-    <span className="inline-flex shrink-0 items-center gap-6 pr-10 sm:gap-8 sm:pr-14">
-      <span className="text-[clamp(0.95rem,2vw,1.35rem)] font-bold tracking-[-0.03em] whitespace-nowrap text-[#FFE14A] [font-family:var(--font-gmarket-sans),sans-serif]">
-        {text}
-      </span>
-      <img src="/logo.png" alt="" className="h-8 w-auto shrink-0 sm:h-10" />
+    <span className="inline-flex shrink-0 items-center">
+      <img
+        src="/rollingText.png"
+        alt="레고티켓"
+        width={2134}
+        height={80}
+        className="h-8 w-auto max-w-none shrink-0 sm:h-10"
+      />
     </span>
   );
 };
